@@ -1,0 +1,31 @@
+{
+  "name": "luong",
+  "display_name": "Bài 3. Luong",
+  "attention_mode": "luong",
+  "device": "cuda",
+  "num_params": 7959971,
+  "best_epoch": 10,
+  "avg_sec_per_epoch": 88.25453883159996,
+  "dev_metrics": {
+    "nll_loss": 4.465794730048948,
+    "rougeL_f1": 0.3018913572133836,
+    "rougeL_precision": 0.32241178694577294,
+    "rougeL_recall": 0.2879425415370526
+  },
+  "test_metrics": {
+    "nll_loss": 4.315055909434255,
+    "rougeL_f1": 0.31480887059350465,
+    "rougeL_precision": 0.3402918028697667,
+    "rougeL_recall": 0.29739526895689905
+  },
+  "vocab_sizes": {
+    "src": 8943,
+    "tgt": 4003
+  },
+  "split_sizes": {
+    "train": 18607,
+    "dev": 1901,
+    "test": 1786
+  },
+  "run_dir": "/kaggle/working/outputs/luong"
+}

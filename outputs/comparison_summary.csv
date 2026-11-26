@@ -1,0 +1,4 @@
+﻿Mô hình,ROUGE-L dev,ROUGE-L test,Số tham số,Giây/epoch
+Bài 1. Không attention,0.2274,0.2293,7500963,60.56
+Bài 2. Bahdanau,0.2989,0.3133,8025763,98.47
+Bài 3. Luong,0.3019,0.3148,7959971,88.25

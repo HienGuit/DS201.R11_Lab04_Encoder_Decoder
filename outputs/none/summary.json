@@ -1,0 +1,31 @@
+{
+  "name": "none",
+  "display_name": "Bài 1. Không attention",
+  "attention_mode": "none",
+  "device": "cuda",
+  "num_params": 7500963,
+  "best_epoch": 9,
+  "avg_sec_per_epoch": 60.55636083720001,
+  "dev_metrics": {
+    "nll_loss": 4.866146550836001,
+    "rougeL_f1": 0.22736442886907318,
+    "rougeL_precision": 0.24921401278779165,
+    "rougeL_recall": 0.21209539706952574
+  },
+  "test_metrics": {
+    "nll_loss": 4.73954194364494,
+    "rougeL_f1": 0.2293182831842635,
+    "rougeL_precision": 0.25338974885210624,
+    "rougeL_recall": 0.21239019049737193
+  },
+  "vocab_sizes": {
+    "src": 8943,
+    "tgt": 4003
+  },
+  "split_sizes": {
+    "train": 18607,
+    "dev": 1901,
+    "test": 1786
+  },
+  "run_dir": "/kaggle/working/outputs/none"
+}

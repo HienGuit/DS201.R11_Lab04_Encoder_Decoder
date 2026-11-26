@@ -1,0 +1,31 @@
+{
+  "name": "bahdanau",
+  "display_name": "Bài 2. Bahdanau",
+  "attention_mode": "bahdanau",
+  "device": "cuda",
+  "num_params": 8025763,
+  "best_epoch": 10,
+  "avg_sec_per_epoch": 98.4653579258,
+  "dev_metrics": {
+    "nll_loss": 4.475502806382361,
+    "rougeL_f1": 0.29892950891366554,
+    "rougeL_precision": 0.31997878631531873,
+    "rougeL_recall": 0.28452954124283064
+  },
+  "test_metrics": {
+    "nll_loss": 4.325496031959197,
+    "rougeL_f1": 0.3133021965133677,
+    "rougeL_precision": 0.33805408816297683,
+    "rougeL_recall": 0.29611996761515597
+  },
+  "vocab_sizes": {
+    "src": 8943,
+    "tgt": 4003
+  },
+  "split_sizes": {
+    "train": 18607,
+    "dev": 1901,
+    "test": 1786
+  },
+  "run_dir": "/kaggle/working/outputs/bahdanau"
+}
